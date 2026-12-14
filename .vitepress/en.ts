@@ -77,6 +77,10 @@ function sidebarLeaves(): DefaultTheme.SidebarItem[] {
           link: "configuration",
         },
         {
+          text: "Commands and Permissions",
+          link: "commands-and-perms",
+        },
+        {
           text: "Fake Player",
           link: "fakeplayer",
         },

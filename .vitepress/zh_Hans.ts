@@ -96,6 +96,7 @@ function sidebarLeaves(): DefaultTheme.SidebarItem[] {
           base: "/zh_Hans/leaves/reference/",
           items: [
             { text: "配置", link: "configuration" },
+            { text: "命令与权限", link: "commands-and-perms" },
             { text: "假人", link: "fakeplayer" },
             { text: "不兼容的插件", link: "incompatible-plugins" },
           ],

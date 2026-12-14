@@ -338,10 +338,15 @@ settings:
       description: Whether to use a bow with the Infinity enchantment when there are
         no arrows in the inventory, just like being in creative mode.
     hopper-counter:
-      default: "false"
-      description: Whether to enable [hopper
-        counters](https://github.com/gnembon/quick-carpet/blob/master/README.md#hoppercounters)
-        and the corresponding command `/leaves counter`.
+      enable:
+        default: "false"
+        description: Whether to enable [hopper
+          counters](https://github.com/gnembon/quick-carpet/blob/master/README.md#hoppercounters)
+          and the `/leaves counter` command.
+      unlimited-speed:
+        default: "false"
+        description: Whether to remove the speed limit on hopper counters for more
+          accurate measurements of high-throughput farms and machines.
     spider-jockeys-drop-gapples:
       default: "-1.0"
       description: The probability of dropping an enchanted golden apple when a spider
